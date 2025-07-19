@@ -21,6 +21,7 @@
 ```
 
 ## Branch Naming Examples
-- `feat/login-api-#1`
-- `fix/sign-validation-#2`
-- `chore/setup-prettier-#3`
+- `chore/init-project-#1`
+- `chore/setup-prettier-#2`
+- `feat/login-api-#3`
+- `fix/sign-validation-#4`
