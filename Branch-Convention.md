@@ -13,6 +13,7 @@
 - `refactor`: 리팩터링하는 브랜치
 - `cicd`: CI/CD 관련 작업을 하는 브랜치
 - `chore`: 그 외 기타 작업을 하는 브랜치
+- `hoxfix`: 긴급 수정 작업을 하는 브랜치
 
 ## Branch Naming
 
